@@ -1,0 +1,71 @@
+name: delivery
+description: "A new Flutter Delivery project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^4.1.0
+  cloud_firestore: ^6.0.1
+  firebase_auth: ^6.0.2
+  firebase_storage: ^13.0.1
+  firebase_messaging: ^16.0.1
+  cloud_functions: ^6.0.2
+
+  # State management
+  provider: ^6.1.5+1
+
+  # Google Maps
+  google_maps_flutter: ^2.13.1
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  location: ^8.0.1
+  google_sign_in: ^7.2.0
+
+  # share and pdf
+  share_plus: ^12.0.0
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  path_provider: ^2.1.5
+
+
+  # Notifications
+  flutter_local_notifications: ^19.4.1
+
+  # Utils
+  intl: ^0.20.2
+  fluttertoast: ^8.2.12
+  cached_network_image: ^3.4.1
+  shared_preferences: ^2.5.3
+  uuid: ^4.5.1
+  dio: ^5.9.0
+  flutter_svg: ^2.2.1
+  image_picker: ^1.2.0
+  image: ^4.5.4
+  device_info_plus: ^11.5.0
+  url_launcher: ^6.3.2
+  permission_handler: ^12.0.1
+  # Payments
+  flutter_stripe: ^12.0.2
+
+  # Code generation / data classes
+  freezed_annotation: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
